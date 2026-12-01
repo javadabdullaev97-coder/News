@@ -40606,3 +40606,13 @@
 {"ev":"fetched","at":"2026-12-01T10:20:56.200Z","link":"https://www.spot.uz/ru/2026/12/01/foziltepa-sale/","status":"200","found":4}
 {"ev":"fetched","at":"2026-12-01T10:20:56.200Z","link":"https://www.gazeta.uz/ru/2026/12/01/javokhir-sindarov/","status":"200","found":3}
 {"ev":"fetched","at":"2026-12-01T10:20:56.200Z","link":"https://www.gazeta.uz/ru/2026/12/01/sel/","status":"200","found":2}
+{"ev":"seen","domain":"uzrealty.uz","at":"2026-12-01T10:50:49.491Z","url":"http://uzrealty.uz/","foundIn":"https://t.me/DAVAKTIVUZ/6684","sourceId":"davaktivuz","context":"DAVLAT AKTIVLARI AGENTLIGINING RASMIY MUNOSABATI\n\nDavlat aktivlari agentligi uzrealty.uz saytida joylashtirilgan «Yagona reyestr» rasmiy maqomga ega emasligini ma’lumqiladi. Mazkur sayt Agentlikka tegishli emas va uning faoliyati Agentlik tomonidan yuritilmaydi.\n\nFuqarolar va tad"}
+{"ev":"seen","domain":"afintl.com","at":"2026-12-01T10:50:52.220Z","url":"https://www.afintl.com/202611300533?utm_source=chatgpt.com","foundIn":"https://anhor.uz/ru/news/afganistan-meduchrezhdeniya-finansirovanie","sourceId":"anhor-uz","context":"Как сообщает Afghanistan International со ссылкой на совместное письмо Всемирного банка и Азиатского банка развития афганскому Минздраву, через ЮНИСЕФ перестанут финансировать 546 медицинских центров, 14 больниц и 46 других служб, включая тюремные клиники и мобильные бригады."}
+{"ev":"fetched","at":"2026-12-01T10:50:52.224Z","link":"https://anhor.uz/ru/news/afganistan-meduchrezhdeniya-finansirovanie","status":"200","found":16}
+{"ev":"fetched","at":"2026-12-01T10:50:52.224Z","link":"https://anhor.uz/ru/news/novogodnyaya-yolka-stolicy-tashkent","status":"200","found":17}
+{"ev":"fetched","at":"2026-12-01T10:50:52.225Z","link":"https://anhor.uz/ru/news/uzbekistantsy-spetsialnaya-id-karta-rasshirennye-prava","status":"200","found":16}
+{"ev":"fetched","at":"2026-12-01T10:50:52.225Z","link":"https://anhor.uz/ru/obshestvo/rekonstruktsiya-parkov-tashkent","status":"200","found":15}
+{"ev":"fetched","at":"2026-12-01T10:50:52.225Z","link":"https://anhor.uz/ru/news/uzbekistan-besplatnaya-peresadka-elektrichka-metro","status":"200","found":16}
+{"ev":"fetched","at":"2026-12-01T10:50:52.225Z","link":"https://www.gazeta.uz/ru/2026/12/01/free/","status":"200","found":2}
+{"ev":"fetched","at":"2026-12-01T10:50:52.225Z","link":"https://nuz.uz/2026/12/01/v-devyati-regionah-uzbekistana-obyavleno-preduprezhdenie-ob-ugroze-selej-i-pavodkov/","status":"200","found":54}
+{"ev":"fetched","at":"2026-12-01T10:50:52.225Z","link":"https://podrobno.uz/cat/politic/tashkent-i-bishkek-prodolzhayut-markirovku-soglasovannykh-uchastkov-gosgranitsy/","status":"200","found":5}
