@@ -46,3 +46,6 @@ output/validation-sample.json
 # Изолированные git worktree для субагентов (Agent isolation: "worktree").
 # Локальная инфраструктура сессии Claude Code, не редакционный артефакт.
 .claude/worktrees/
+
+# Пробные прогоны scripts/newsroom.mjs --dry-run
+.newsroom-dry/

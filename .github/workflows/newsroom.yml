@@ -1,0 +1,107 @@
+name: Newsroom
+
+# Редакция целиком: сбор лент и производство материалов одним прогоном,
+# каждые 15 минут по часам Cloudflare (src/worker.ts, событие newsroom).
+#
+# ЗАЧЕМ ВМЕСТО ПЛАНЁРОК. До декабря 2026 материалы производили часовые
+# сессии Claude Code с агентами-субагентами, и недельный лимит подписки
+# сгорал за два дня. Здесь планёрка — программа (scripts/newsroom.mjs):
+# порядок работы задаёт код, модель вызывается один раз на задачу, а пустой
+# прогон, когда новостей нет, не стоит ни одного токена. Поэтому прогон
+# можно делать частым: новость выходит через 15–25 минут после появления,
+# а не «на следующей планёрке».
+#
+# ЗАЧЕМ СБОР ЗДЕСЬ ЖЕ. Раньше лента собиралась отдельным воркфлоу дважды
+# в час, и каждый сбор был отдельным коммитом в main. Один прогон — один
+# коммит: свежий инбокс, отметки тем, очередь и картинки уезжают вместе.
+#
+# БЕЗ ТОКЕНА РАБОТАЕТ НАПОЛОВИНУ. Секрет CLAUDE_CODE_OAUTH_TOKEN выпускается
+# на машине владельца командой `claude setup-token` и кладётся в секреты
+# репозитория. Пока его нет, прогон собирает ленты и коммитит инбокс, а этап
+# с моделью пропускает с предупреждением — ничего не падает.
+
+on:
+  repository_dispatch:
+    types: [newsroom]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = пробный прогон: ничего не писать в очередь"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  # Один прогон за раз. Отмена ожидающего здесь безопасна: следующий через
+  # 15 минут увидит те же новости — инбокс читается целиком каждый раз.
+  group: newsroom
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: |
+          npm install --no-audit --no-fund --no-save
+          # Pillow — подготовка картинки, pdftotext — тексты постановлений
+          # и обзоров ЦБ, которые ведомства публикуют в PDF.
+          python3 -m pip install --quiet --disable-pip-version-check "Pillow>=10,<12"
+          command -v pdftotext >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null
+
+      - name: Collect feeds
+        run: |
+          node scripts/pull-news-inbox.mjs
+          node scripts/pull-telegram-inbox.mjs
+          node scripts/harvest-source-links.mjs --limit=8
+          node scripts/pull-scrape-inbox.mjs
+          node scripts/build-source-index.mjs
+          node scripts/breaking-watch.mjs
+          node scripts/rotate-inbox.mjs --apply
+          node scripts/topic-journal.mjs compact --older-than-days=3
+
+      - name: Produce
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: |
+          if [[ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]]; then
+            echo "::warning::Нет секрета CLAUDE_CODE_OAUTH_TOKEN — материалы не производятся, только сбор лент. Выпусти токен: claude setup-token"
+            exit 0
+          fi
+          npm install -g @anthropic-ai/claude-code --no-audit --no-fund --silent
+          if [[ "$DRY" == "1" ]]; then
+            node scripts/newsroom.mjs --dry-run --since-hours=3 --out=/tmp/newsroom-dry
+          else
+            node scripts/newsroom.mjs --live --since-hours=3
+          fi
+
+      - name: Commit and push
+        if: always()
+        run: |
+          PATHS="content/inbox content/queue content/state public/images/posts"
+          if [[ -z $(git status --porcelain $PATHS) ]]; then
+            echo "Ничего нового — не коммитим."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $PATHS
+          QUEUED=$(git diff --cached --name-only content/queue | grep -cvE '\.(uz|en)\.mdx$' || true)
+          STAMP=$(TZ='Asia/Tashkent' date '+%H:%M %d.%m')
+          git commit -q -m "newsroom: $STAMP Ташкента — в очередь $QUEUED"
+          bash .github/scripts/git-push-with-rebase.sh
