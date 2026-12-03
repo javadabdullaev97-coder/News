@@ -41475,3 +41475,14 @@
 {"ev":"fetched","at":"2026-12-03T02:20:53.491Z","link":"https://www.spot.uz/ru/2026/12/02/new-tashkent-stadium/","status":"200","found":4}
 {"ev":"fetched","at":"2026-12-03T02:20:53.491Z","link":"https://kun.uz/news/2026/12/02/shov-shuvli-sarlavha-yoshlarni-rost-xabardan-ham-sovitdi-63154","status":"200","found":1}
 {"ev":"fetched","at":"2026-12-03T02:20:53.491Z","link":"https://www.spot.uz/ru/2026/12/02/digital-currency/","status":"200","found":5}
+{"ev":"seen","domain":"kia.uz","at":"2026-12-03T02:50:57.464Z","url":"https://kia.uz/special-offers/new-year-kia-sonet","foundIn":"https://kun.uz/news/2026/12/02/kia-sonet-dekabr-oyining-oxirigacha-maxsus-yangi-yil-narxida-63127","sourceId":"kun-uz","context":"Maxsus taklif"}
+{"ev":"seen","domain":"globaltimes.cn","at":"2026-12-03T02:50:57.464Z","url":"https://www.globaltimes.cn/page/202612/1375395.shtml","foundIn":"https://kun.uz/news/2026/12/02/xitoy-raketasi-ilk-bor-dengizdan-fazoga-kotarildi-63145","sourceId":"kun-uz","context":"qöyildi"}
+{"ev":"seen","domain":"riamo.ru","at":"2026-12-03T02:50:57.464Z","url":"https://riamo.ru/articles/istorii/ne-tolko-interstellar-15-filmov-s-majklom-kejnom-kotorye-stoit-peresmotret/?from=inf_cards","foundIn":"https://daryo.uz/2026/12/02/faqat-interstellar-emas-maykl-keyn-ishtirokidagi-qayta-korishga-arziydigan-eng-yaxshi-filmlar","sourceId":"daryo-uz","context":"Maykl Keyn ishtirokidagi 17 ta e’tiborga molik filmni, jumladan, u bosh rolni emas, balki syujet uchun muhim bo‘lgan rollarni ijro etgan kartinalarni yodga olamiz."}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://kun.uz/news/2026/12/02/kia-sonet-dekabr-oyining-oxirigacha-maxsus-yangi-yil-narxida-63127","status":"200","found":6}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://kun.uz/news/2026/12/02/ozbekiston-importi-eksportdan-154-mlrd-dollarga-oshdi-63142","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://repost.uz/pogorela-vsya-semya","status":"200","found":29}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://repost.uz/life/zohid-v-ojidanii-chuda","status":"200","found":18}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://repost.uz/smertelnaya-avariya-na-mejdunarodnoy-doroge","status":"200","found":28}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://kun.uz/news/2026/12/02/xitoy-raketasi-ilk-bor-dengizdan-fazoga-kotarildi-63145","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://daryo.uz/2026/12/02/faqat-interstellar-emas-maykl-keyn-ishtirokidagi-qayta-korishga-arziydigan-eng-yaxshi-filmlar","status":"200","found":7}
+{"ev":"fetched","at":"2026-12-03T02:50:57.468Z","link":"https://daryo.uz/2026/12/02/hozirgi-qoidalar-deyarli-mukammal-konor-makgregor","status":"200","found":6}
