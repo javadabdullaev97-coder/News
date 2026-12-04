@@ -42064,3 +42064,12 @@
 {"ev":"fetched","at":"2026-12-04T06:20:57.871Z","link":"https://www.gazeta.uz/ru/2026/12/04/cashback/","status":"200","found":7}
 {"ev":"fetched","at":"2026-12-04T06:20:57.871Z","link":"https://kun.uz/news/2026/12/04/qashqadaryoda-qiziga-qol-kotargan-ota-jarimaga-tortildi-63461","status":"200","found":1}
 {"ev":"fetched","at":"2026-12-04T06:20:57.871Z","link":"https://kun.uz/news/2026/12/04/yanvar-oyida-20-darajagacha-sovuq-kutilmoqda-63464","status":"200","found":1}
+{"ev":"seen","domain":"aci-europe.org","at":"2026-12-04T06:50:56.320Z","url":"https://www.aci-europe.org/media-room/630-european-air-passenger-traffic-grows-by-1-9-in-october.html?utm_source=chatgpt.com","foundIn":"https://anhor.uz/ru/news/tashkent-airport-passazhiropotok-rost-oktyabr","sourceId":"anhor-uz","context":"Международный аэропорт Ташкента в октябре 2026 года обслужил на 13,4% больше пассажиров, чем годом ранее. Об этом сообщила ассоциация ACI Europe. Ташкент показал второй по величине прирост в группе аэропортов, обслуживающих от 10 млн до 25 млн пассажиров в год."}
+{"ev":"fetched","at":"2026-12-04T06:50:56.326Z","link":"https://anhor.uz/ru/news/tashkent-airport-passazhiropotok-rost-oktyabr","status":"200","found":19}
+{"ev":"fetched","at":"2026-12-04T06:50:56.326Z","link":"https://anhor.uz/ru/news/gosuchtrezhdeniyam-arenda-vykup","status":"200","found":21}
+{"ev":"fetched","at":"2026-12-04T06:50:56.326Z","link":"https://anhor.uz/ru/news/srednyaya-stavka-kredity-sumakh-19-3","status":"200","found":43}
+{"ev":"fetched","at":"2026-12-04T06:50:56.326Z","link":"https://anhor.uz/ru/news/hokimiyat-tashkent-remont-66-mlrd","status":"200","found":20}
+{"ev":"fetched","at":"2026-12-04T06:50:56.326Z","link":"https://anhor.uz/ru/news/rezervuar-vody-tashkenta-200-tys-kubometrov","status":"200","found":16}
+{"ev":"fetched","at":"2026-12-04T06:50:56.327Z","link":"https://anhor.uz/ru/news/novyy-tashkent-futbolnaya-akademiya-fulhem","status":"200","found":22}
+{"ev":"fetched","at":"2026-12-04T06:50:56.327Z","link":"https://podrobno.uz/cat/obchestvo/zhiteli-47-mnogoetazhnykh-domov-v-odnom-iz-rayonov-tashkenta-ostalis-bez-gaza-do-vechera/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-04T06:50:56.327Z","link":"https://nuz.uz/2026/12/04/uzbekistan-vyigral-obshhij-zachyot-kubka-mira-po-boksu-zavoevav-15-medalej/","status":"200","found":55}
