@@ -42081,3 +42081,15 @@
 {"ev":"fetched","at":"2026-12-04T07:21:14.305Z","link":"https://podrobno.uz/cat/proisshestviya/v-tashkente-paren-poluchil-10-sutok-za-oskorbleniya-gorozhan-video-/","status":"200","found":5}
 {"ev":"fetched","at":"2026-12-04T07:21:14.305Z","link":"https://podrobno.uz/cat/economic/iz-proekta-byudzheta-uzbekistana-na-2027-god-ubrali-nalog-na-protsenty-po-vkladam-schetnaya-palata/","status":"200","found":3}
 {"ev":"fetched","at":"2026-12-04T07:21:14.305Z","link":"https://www.gazeta.uz/ru/2026/12/04/january/","status":"200","found":2}
+{"ev":"seen","domain":"olympic.uz","at":"2026-12-04T07:50:51.167Z","url":"https://olympic.uz/ru/news/olymp-news-719","foundIn":"https://podrobno.uz/cat/sport/glavoy-federatsii-regbi-uzbekistana-stal-ministr-oborony/","sourceId":"podrobno-uz","context":"Внеочередная выборная конференция прошла в Министерстве обороны при участии представителей спортивного ведомства, Национального олимпийского комитета и Федерации регби Узбекистана."}
+{"ev":"seen","domain":"zira.uz","at":"2026-12-04T07:50:51.167Z","url":"https://zira.uz/","foundIn":"https://www.gazeta.uz/ru/2026/12/04/first-snow/","sourceId":"gazeta-uz","context":"Afisha Spot Zira Погода Вакансии"}
+{"ev":"seen","domain":"pogoda.uz","at":"2026-12-04T07:50:51.167Z","url":"https://pogoda.uz/","foundIn":"https://www.gazeta.uz/ru/2026/12/04/first-snow/","sourceId":"gazeta-uz","context":"Afisha Spot Zira Погода Вакансии"}
+{"ev":"seen","domain":"imf.org","at":"2026-12-04T07:50:51.167Z","url":"https://www.imf.org/en/news/articles/2025/11/26/pr-25397-uzbekistan-imf-staff-concludes-visit","foundIn":"https://www.gazeta.uz/ru/2026/12/04/gold-budget/","sourceId":"gazeta-uz","context":"В ноябре 2025 года эксперты фонда предупреждали, что расходование сверхплановых бюджетных доходов, в том числе полученных за счёт высоких цен на золото, может привести к перегреву экономики."}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://anhor.uz/ru/news/syrdarya-tekhnikum-rukovoditeli-uvoleny-travma","status":"200","found":17}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://podrobno.uz/cat/economic/uzbekneftegaz-uvelichil-postavki-benzina-na-birzhu/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://podrobno.uz/cat/sport/glavoy-federatsii-regbi-uzbekistana-stal-ministr-oborony/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://kun.uz/news/2026/12/04/tuproqdan-hol-sorash-kuni-toshkentda-xalqaro-anjuman-otmoqda-63388","status":"200","found":0}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://podrobno.uz/cat/obchestvo/zima-beret-svoe-sinoptiki-rasskazali-o-pogode-na-vykhodnye-v-uzbekistane/","status":"200","found":3}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://www.gazeta.uz/ru/2026/12/04/first-snow/","status":"200","found":74}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://repost.uz/raskril-nemnogo-detaley","status":"200","found":28}
+{"ev":"fetched","at":"2026-12-04T07:50:51.172Z","link":"https://www.gazeta.uz/ru/2026/12/04/gold-budget/","status":"200","found":6}
