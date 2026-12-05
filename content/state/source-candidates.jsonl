@@ -42444,3 +42444,12 @@
 {"ev":"fetched","at":"2026-12-05T00:21:08.857Z","link":"https://daryo.uz/2026/12/04/dunyoning-qayerida-bolmasin-biz-uchun-begona-ozbekistonlik-yoq-shavkat-mirziyoyev","status":"200","found":12}
 {"ev":"fetched","at":"2026-12-05T00:21:08.857Z","link":"https://daryo.uz/2026/12/04/sindorovning-galaba-qozonish-ehtimoli-allaqachon-90-atrofida-fabiano-karuana","status":"200","found":6}
 {"ev":"fetched","at":"2026-12-05T00:21:08.857Z","link":"https://daryo.uz/2026/12/04/ozbekistonda-2027-yil-yanvarida-qanday-ob-havo-boladi","status":"200","found":9}
+{"ev":"seen","domain":"meteo.uz","at":"2026-12-05T00:51:21.387Z","url":"https://www.meteo.uz/#/ru/forecasts/next-day","foundIn":"https://nuz.uz/2026/12/05/v-uzbekistane-5-dekabrya-prodolzhatsya-snegopady-i-poholodanie-na-severe-do-%e2%88%9220-gradusov/","sourceId":"nuz-uz","context":"По прогнозу Узгидромета, в Ташкенте временами пройдут дождь и снег. Также ожидается туман. Ночью температура составит от −1 до +1 градуса, днём — +1…+3."}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://www.gazeta.uz/ru/2026/12/04/weather/","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://www.gazeta.uz/ru/2026/12/04/tax-policy/","status":"200","found":8}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://www.spot.uz/ru/2026/12/04/deposit-tax-cancelled/","status":"200","found":7}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://www.spot.uz/ru/2026/12/04/it-clusters/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://kun.uz/news/2026/12/04/hafta-oxirida-qor-yogishi-davom-etadi-63478","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://kun.uz/news/2026/12/04/somon-yolida-yana-23-ta-uyqudagi-qora-tuynuk-topildi-63468","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://kun.uz/news/2026/12/04/yamal-yil-oxirigacha-safdan-chiqdi-63462","status":"200","found":0}
+{"ev":"fetched","at":"2026-12-05T00:51:21.390Z","link":"https://nuz.uz/2026/12/05/v-uzbekistane-5-dekabrya-prodolzhatsya-snegopady-i-poholodanie-na-severe-do-%e2%88%9220-gradusov/","status":"200","found":56}
