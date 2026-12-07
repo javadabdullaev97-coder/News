@@ -43191,3 +43191,12 @@
 {"ev":"fetched","at":"2026-12-07T13:20:54.942Z","link":"https://kapital.uz/pilotnyj-proekt-po-privatizaczii-selhozzemel/","status":"200","found":34}
 {"ev":"fetched","at":"2026-12-07T13:20:54.942Z","link":"https://kapital.uz/vorkshop-agentstva-index/","status":"200","found":39}
 {"ev":"fetched","at":"2026-12-07T13:20:54.942Z","link":"https://kapital.uz/uprostit-pogashenie-kreditov/","status":"200","found":34}
+{"ev":"seen","domain":"turkmen.news","at":"2026-12-07T13:51:04.737Z","url":"https://turkmen.news/2026/12/04/ot-degradacii-k-tenevomu-banu-v-turkmenistane-polzovatelyam-massovo-zamedlayut-internet/","foundIn":"https://anhor.uz/ru/news/turkmenistan-internet-skorost-256","sourceId":"anhor-uz","context":"С 3 декабря большинство абонентов стационарного интернета в Туркменистане столкнулись с массовым ограничением скорости. Операторы «Туркментелеком» и Ашхабадская городская телефонная сеть (АГТС) снизили скорость соединения до 256 Кбит/с. Ранее такую меру применяли выборочно, однак"}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://anhor.uz/ru/news/besplatnaya-reabilitaciya-elektronnyye-vauchery","status":"200","found":15}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://anhor.uz/ru/news/turkmenistan-internet-skorost-256","status":"200","found":15}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://anhor.uz/ru/news/tashkent-avtobusnie-marshruty-oblast","status":"200","found":15}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://podrobno.uz/cat/economic/v-kazhdoy-oblasti-uzbekistana-nachnut-sozdavat-rybovodcheskie-kholdingi/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://podrobno.uz/cat/obchestvo/mirziyeev-obsudil-s-glavoy-konstitutsionnogo-suda-prava-grazhdan-i-vyzovy-iskusstvennogo-intellekta/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://podrobno.uz/cat/obchestvo/v-uzbekistane-budut-vyplachivat-do-4-millionov-sumov-za-telyat-poluchennykh-s-pomoshchyu-biotekhnolo/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://podrobno.uz/cat/podrobno/turisty-smogut-oplachivat-uslugi-v-uzbekistane-eshche-do-priezda-tsb-protestiruet-global-pay/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-07T13:51:04.740Z","link":"https://podrobno.uz/cat/economic/uzbekistan-privlechet-eshche-500-millionov-dollarov-na-razvitie-zhivotnovodstva-i-rasshirit-podderzh/","status":"200","found":6}
