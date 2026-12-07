@@ -43032,3 +43032,13 @@
 {"ev":"fetched","at":"2026-12-07T06:20:52.094Z","link":"https://www.spot.uz/ru/2026/12/07/prices-nov26/","status":"200","found":4}
 {"ev":"fetched","at":"2026-12-07T06:20:52.094Z","link":"https://kun.uz/news/2026/12/07/toshkentda-germaniya-ishtirokida-yangi-dam-olish-maskanlari-barpo-etilishi-mumkin-63775","status":"200","found":1}
 {"ev":"fetched","at":"2026-12-07T06:20:52.094Z","link":"https://kun.uz/news/2026/12/07/xitoy-dengiz-shamolidan-30-million-xonadonga-etarli-elektr-energiyasi-oldi-63778","status":"200","found":1}
+{"ev":"seen","domain":"dvidshub.net","at":"2026-12-07T06:51:17.278Z","url":"https://www.dvidshub.net/image/10127471/509th-bw-187th-fw-33rd-fw-6th-arw-conduct-integration-flight","foundIn":"https://kun.uz/news/2026/12/07/aqshning-uchar-qanoti-f-35-qiruvchilari-bilan-bir-safda-uchdi-63792","sourceId":"kun-uz","context":"edi"}
+{"ev":"seen","domain":"crowdstrike.com","at":"2026-12-07T06:51:17.278Z","url":"https://www.crowdstrike.com/explore/2026-global-threat-report","foundIn":"https://kun.uz/news/2026/12/07/hakerlar-bir-qurilmadan-boshqasiga-atigi-27-soniyada-otdi-63782","sourceId":"kun-uz","context":"körsatdi"}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://anhor.uz/ru/obshestvo/konstitutsiya-uzbekistana-prava-grazhdan","status":"200","found":14}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://podrobno.uz/cat/proisshestviya/v-chirchike-shkolnik-vypal-iz-okna-vtorogo-etazha/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://podrobno.uz/cat/obchestvo/khokim-surkhandari-predlozhil-taksistam-lgotnye-kredity-na-elektromobili-iz-za-nekhvatki-gaza-video/","status":"200","found":84}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://kun.uz/news/2026/12/07/aqshning-uchar-qanoti-f-35-qiruvchilari-bilan-bir-safda-uchdi-63792","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://kun.uz/news/2026/12/07/hakerlar-bir-qurilmadan-boshqasiga-atigi-27-soniyada-otdi-63782","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://www.spot.uz/ru/2026/12/07/qosimov/","status":"200","found":6}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://kun.uz/news/2026/12/07/toshkentda-500-dollar-olayotgan-soxta-ichki-ishlar-xodimi-qolga-tushdi-63780","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-07T06:51:17.286Z","link":"https://nuz.uz/2026/12/07/suez-i-universitet-tiiimsh-podpisali-soglashenie-o-razvitii-obrazovaniya-i-nauchnyh-issledovanij-v-vodnom-sektore/","status":"200","found":55}
