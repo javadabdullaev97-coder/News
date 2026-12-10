@@ -44196,3 +44196,13 @@
 {"ev":"fetched","at":"2026-12-10T00:20:52.935Z","link":"https://daryo.uz/2026/12/09/ozgidromet-10-dekabrda-yomgir-yogishi-ehtimoli-bor-hududlarni-malum-qildi","status":"200","found":4}
 {"ev":"fetched","at":"2026-12-10T00:20:52.935Z","link":"https://daryo.uz/2026/12/09/vyetnam-poytaxtida-eng-baland-bino-tramp-nomi-ostida-quriladi","status":"200","found":13}
 {"ev":"fetched","at":"2026-12-10T00:20:52.935Z","link":"https://www.spot.uz/ru/2026/12/09/excise-tax/","status":"200","found":2}
+{"ev":"seen","domain":"azurewebsites.net","at":"2026-12-10T00:50:54.152Z","url":"https://content-frontend-prod.azurewebsites.net/en/article/jeddah-tower-reaches-125th-floor-nears-metres","foundIn":"https://kun.uz/news/2026/12/09/jidda-minorasining-boyi-yarim-kilometrdan-oshdi-64046","sourceId":"kun-uz","context":"baholangan"}
+{"ev":"seen","domain":"pnas.org","at":"2026-12-10T00:50:54.152Z","url":"https://www.pnas.org/doi/10.1073/pnas.2615690123","foundIn":"https://kun.uz/news/2026/12/09/fiziklar-igna-sanchilganda-ham-yorilmaydigan-pufak-yaratdi-64042","sourceId":"kun-uz","context":"qildi"}
+{"ev":"fetched","at":"2026-12-10T00:50:54.155Z","link":"https://kun.uz/news/2026/12/09/jidda-minorasining-boyi-yarim-kilometrdan-oshdi-64046","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-10T00:50:54.156Z","link":"https://kun.uz/news/2026/12/09/bavariya-autsayderdan-5-ta-gol-otkazdi-turklar-va-greklar-oyinida-janjal-kun-oyinlari-64049","status":"200","found":0}
+{"ev":"fetched","at":"2026-12-10T00:50:54.156Z","link":"https://kun.uz/news/2026/12/09/fiziklar-igna-sanchilganda-ham-yorilmaydigan-pufak-yaratdi-64042","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-10T00:50:54.156Z","link":"https://kun.uz/news/2026/12/09/toshkentda-uy-joylarni-ommaviy-baholash-muhokamasi-yakunlandi-endi-nima-boladi-63856","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-10T00:50:54.156Z","link":"https://www.gazeta.uz/ru/2026/12/09/narcotics/","status":"200","found":2}
+{"ev":"fetched","at":"2026-12-10T00:50:54.156Z","link":"https://repost.uz/life/teper-malo-komu-smeshno","status":"200","found":18}
+{"ev":"fetched","at":"2026-12-10T00:50:54.156Z","link":"https://repost.uz/otchet-vse-podtverjdaet","status":"200","found":27}
+{"ev":"fetched","at":"2026-12-10T00:50:54.156Z","link":"https://repost.uz/teper-i-tam-vse-oficialno","status":"200","found":28}
