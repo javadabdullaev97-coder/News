@@ -45600,3 +45600,8 @@
 {"ev":"fetched","at":"2026-12-13T02:50:58.247Z","link":"https://anhor.uz/ru/news/negosudarstvennye-uchebnie-tsentry-kompensatsiya-raskhody","status":"200","found":16}
 {"ev":"fetched","at":"2026-12-13T02:50:58.247Z","link":"https://anhor.uz/ru/v-mire/respublikantsy-vens-2028","status":"200","found":12}
 {"ev":"fetched","at":"2026-12-13T02:50:58.247Z","link":"https://anhor.uz/ru/news/uzbekistan-youth-chess-rapid-world","status":"200","found":12}
+{"ev":"seen","domain":"fide.com","at":"2026-12-13T03:51:08.431Z","url":"https://ratings.fide.com/top_lists.phtml?list=open","foundIn":"https://kun.uz/news/2026/12/13/sindorovning-chempionligi-va-elektromobilga-otish-zarurati-hafta-dayjesti-64568","sourceId":"kun-uz","context":"reytingida"}
+{"ev":"seen","domain":"goldenpages.uz","at":"2026-12-13T03:51:08.431Z","url":"https://www.goldenpages.uz/uz/benzin-cena/","foundIn":"https://kun.uz/news/2026/12/13/sindorovning-chempionligi-va-elektromobilga-otish-zarurati-hafta-dayjesti-64568","sourceId":"kun-uz","context":"19 500 sömgaça"}
+{"ev":"fetched","at":"2026-12-13T03:51:08.433Z","link":"https://kun.uz/news/2026/12/13/sindorovning-chempionligi-va-elektromobilga-otish-zarurati-hafta-dayjesti-64568","status":"200","found":36}
+{"ev":"fetched","at":"2026-12-13T03:51:08.433Z","link":"https://daryo.uz/2026/12/13/green-universityning-ikki-instituti-yilning-eng-yaxshi-10-ta-ilmiy-tadqiqot-instituti-qatoriga-kirdi","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-13T03:51:08.433Z","link":"https://daryo.uz/2026/12/13/gazoda-shifokorlar-isroil-zarbasida-halok-bolgan-ayolning-qornidagi-chaqaloqni-saqlab-qoldi","status":"200","found":7}
