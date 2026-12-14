@@ -45907,3 +45907,13 @@
 {"ev":"fetched","at":"2026-12-14T07:21:10.631Z","link":"https://kun.uz/news/2026/12/14/yangi-yilda-kimlar-4-kun-dam-oladi-kimlar-2-yanvardayoq-ishga-chiqadi-64722","status":"200","found":1}
 {"ev":"fetched","at":"2026-12-14T07:21:10.631Z","link":"https://www.spot.uz/ru/2026/12/14/boeing-777/","status":"200","found":6}
 {"ev":"fetched","at":"2026-12-14T07:21:10.631Z","link":"https://www.gazeta.uz/ru/2026/12/14/peace-corps/","status":"200","found":8}
+{"ev":"seen","domain":"cgtn.com","at":"2026-12-14T07:51:03.368Z","url":"https://www.cgtn.com/special/39-killed-in-M5-8-quake-in-NW-China-rescue-work-underway.html","foundIn":"https://www.gazeta.uz/ru/2026/12/14/china-earthquake/","sourceId":"gazeta-uz","context":"По последним данным, в провинции Ганьсу погибли 59 человек, ещё два человека — в соседнем Нинся-Хуэском автономном районе."}
+{"ev":"seen","domain":"news.cn","at":"2026-12-14T07:51:03.368Z","url":"https://english.news.cn/20261214/b7b29d83b7154bf7b714b69fd4afed4e/c.html","foundIn":"https://www.gazeta.uz/ru/2026/12/14/china-earthquake/","sourceId":"gazeta-uz","context":"Председатель КНР Си Цзиньпин распорядился задействовать все силы для проведения поисково-спасательных работ и оказания медицинской помощи раненым."}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://anhor.uz/ru/news/stipendiya-al-horezmi-uzbekistan-noutbuki","status":"200","found":12}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://anhor.uz/ru/kul-tura/baxrom-sabirov-mejdu-vostochnoy-miniatyuroy-i-evropeyskim-voobrajeniem","status":"200","found":18}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://anhor.uz/ru/news/inostrannye-turisty-uzbekistana-rost-19","status":"200","found":12}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://www.gazeta.uz/ru/2026/12/14/china-earthquake/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://www.spot.uz/ru/2026/12/14/us-investitions/","status":"200","found":8}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://www.gazeta.uz/ru/2026/12/14/uzb-us-business-forum/","status":"200","found":10}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://kun.uz/news/2026/12/14/oramizda-temir-parda-bor-edi-aqsh-davlat-kotibi-orinbosari-64732","status":"200","found":0}
+{"ev":"fetched","at":"2026-12-14T07:51:03.376Z","link":"https://nuz.uz/2026/12/14/v-uzbekistane-vvedut-edinuyu-sistemu-vospitaniya-detej-ot-detskogo-sada-do-vuza/","status":"200","found":54}
