@@ -45849,3 +45849,13 @@
 {"ev":"fetched","at":"2026-12-14T04:21:14.750Z","link":"https://daryo.uz/2026/12/14/ozbek-ayvonlari-mamlakatlarimiz-ortasidagi-dostlikning-gozal-ramziga-aylandi-aqsh-ichki-ishlar-vaziri","status":"200","found":10}
 {"ev":"fetched","at":"2026-12-14T04:21:14.750Z","link":"https://daryo.uz/2026/12/14/xitoyda-salkam-6-magnitudali-zilzila-yuz-berdi-39-kishi-halok-boldi-video","status":"200","found":6}
 {"ev":"fetched","at":"2026-12-14T04:21:14.750Z","link":"https://nuz.uz/2026/12/14/v-uzbekistane-14-dekabrya-ozhidaetsya-moroznaya-pogoda-mestami-tuman-i-silnyj-veter/","status":"200","found":55}
+{"ev":"seen","domain":"weather.com","at":"2026-12-14T04:51:12.133Z","url":"https://weather.com/ru-KG/uz/city/tashkent/tenday","foundIn":"https://www.afisha.uz/ru/gorod/2026/12/14/weather","sourceId":"afisha-uz","context":"Прогноз погоды в Ташкенте на рабочую неделю с 14 по 18 декабря."}
+{"ev":"seen","domain":"springer.com","at":"2026-12-14T04:51:12.133Z","url":"https://link.springer.com/article/10.1007/s44338-026-00275-y","foundIn":"https://kun.uz/news/2026/12/14/yoqolgan-mushuklar-20-kilometrdan-ziyod-yol-bosib-uyiga-qaytdi-64682","sourceId":"kun-uz","context":"örganilgan"}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://anhor.uz/ru/v-mire/zemletryasenie-gansu-39-pogibshih","status":"200","found":16}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://www.afisha.uz/ru/gorod/2026/12/14/weather","status":"200","found":3}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://www.spot.uz/ru/2026/12/14/us-uzb-forum/","status":"200","found":3}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://www.spot.uz/ru/2026/12/14/audit-standards/","status":"200","found":3}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://kun.uz/news/2026/12/14/yoqolgan-mushuklar-20-kilometrdan-ziyod-yol-bosib-uyiga-qaytdi-64682","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://nuz.uz/2026/12/14/shavkat-mirziyoev-i-ilham-aliev-obsudili-razvitie-dvustoronnego-sotrudnichestva/","status":"200","found":55}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://podrobno.uz/cat/economic/shavkat-mirziyeev-provel-seriyu-peregovorov-s-rukovoditelyami-krupnykh-zarubezhnykh-kompaniy-v-ssha/","status":"200","found":8}
+{"ev":"fetched","at":"2026-12-14T04:51:12.137Z","link":"https://kun.uz/news/2026/12/14/byornem-g20-sammitida-putindan-urushni-toxtatishni-talab-qilmoqchi-64652","status":"200","found":1}
