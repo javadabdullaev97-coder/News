@@ -46257,3 +46257,13 @@
 {"ev":"fetched","at":"2026-12-14T23:51:12.912Z","link":"https://www.gazeta.uz/ru/2026/12/14/uzbekistan-airways-boeing-737-max/","status":"200","found":4}
 {"ev":"fetched","at":"2026-12-14T23:51:12.912Z","link":"https://www.gazeta.uz/ru/2026/12/14/bribery/","status":"200","found":5}
 {"ev":"fetched","at":"2026-12-14T23:51:12.912Z","link":"https://kapital.uz/uzbekistane-vremenno-razreshili-oplachivat-benzin/","status":"200","found":5}
+{"ev":"seen","domain":"doi.org","at":"2026-12-15T00:20:54.903Z","url":"https://doi.org/10.1016/j.cub.2026.11.034","foundIn":"https://kun.uz/news/2026/12/14/qadimgi-kit-ozi-chiqargan-ultratovushni-eshitmagan-bolishi-mumkin-64688","sourceId":"kun-uz","context":"dargumon"}
+{"ev":"seen","domain":"unilym.com","at":"2026-12-15T00:20:54.903Z","url":"https://www.unilym.com/articles/tianju-recovery-ship-20261126","foundIn":"https://kun.uz/news/2026/12/14/xitoy-140-metrli-suzuvchi-kosmodrom-qurdi-64685","sourceId":"kun-uz","context":"etdi"}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://kun.uz/news/2026/12/14/qadimgi-kit-ozi-chiqargan-ultratovushni-eshitmagan-bolishi-mumkin-64688","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://kun.uz/news/2026/12/14/maktablar-yashil-sariq-va-qizil-toifalarga-ajratiladi-64700","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://kun.uz/news/2026/12/14/bogchadan-oliy-talimgacha-yagona-tarbiya-tizimi-joriy-etiladi-64695","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://kun.uz/news/2026/12/14/xitoy-140-metrli-suzuvchi-kosmodrom-qurdi-64685","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://daryo.uz/2026/12/15/ozbekiston-prezidenti-singapur-bosh-vaziri-bilan-uchrashdi","status":"200","found":3}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://kun.uz/news/2026/12/14/maktablarda-yagona-davlat-imtihoni-joriy-etiladi-64691","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://kun.uz/news/2026/12/14/putin-sarmat-raketasi-jangovar-navbatchilikka-qoyilganini-elon-qildi-64670","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-15T00:20:54.906Z","link":"https://repost.uz/mi-tam-toje-est","status":"200","found":29}
