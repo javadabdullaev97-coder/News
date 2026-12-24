@@ -50784,3 +50784,13 @@
 {"ev":"fetched","at":"2026-12-24T12:20:55.546Z","link":"https://www.gazeta.uz/ru/2026/12/24/mirsoatov/","status":"200","found":6}
 {"ev":"fetched","at":"2026-12-24T12:20:55.546Z","link":"https://www.spot.uz/ru/2026/12/24/uz-bond/","status":"200","found":12}
 {"ev":"fetched","at":"2026-12-24T12:20:55.546Z","link":"https://daryo.uz/2026/12/24/toshkent-shahriga-yangi-prokuror-tayinlandi","status":"200","found":9}
+{"ev":"seen","domain":"cmwp.uz","at":"2026-12-24T12:51:00.759Z","url":"https://cmwp.uz/news/ofisnyi-rynok-taskenta-perexodit-v-bolee-zreluiu-fazu-cto-proisxodit-s-predlozeniem-stavkami-i-sprosom-issledovanie-cmwp-uzbekistan?utm_source=chatgpt.com","foundIn":"https://kapital.uz/kommercheskaya-nedvizhimost-uzbekistana-2026/","sourceId":"kapital-uz","context":"Как сообщала CMWP в сентябре, средняя запрашиваемая ставка аренды офисов класса A снизилась примерно до $36 за кв. м против $44 в 2025 году. Однако на изменение показателя повлияло в том числе выделение наиболее дорогих объектов в отдельную категорию Prime."}
+{"ev":"seen","domain":"gov.ru","at":"2026-12-24T12:51:00.759Z","url":"https://fsvps.gov.ru/news/rosselhoznadzor-obespokoen-uvelicheniem-sluchaev-obnaruzhenij-karantinnyh-obektov-v-importnyh-yablokah/","foundIn":"https://kun.uz/news/2026/12/24/rossiya-ozbekiston-va-yana-8-ta-mamlakatdan-olma-importini-cheklashi-mumkin-66311","sourceId":"kun-uz","context":"xabar"}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://podrobno.uz/cat/obchestvo/v-uzbekistane-proveryat-obosnovannost-rosta-tsen-na-taksi/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://podrobno.uz/cat/obchestvo/v-tashkente-planiruyut-postroit-kompleks-dlya-bezdomnykh-zhivotnykh-s-pitomnikom-i-krematoriem/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://www.gazeta.uz/ru/2026/12/24/gas-energy-uzbekistan/","status":"200","found":7}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://nuz.uz/2026/12/24/glavy-mid-uzbekistana-i-irana-proveli-peregovory-v-tashkente/","status":"200","found":56}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://www.spot.uz/ru/2026/12/24/sum-borrowing/","status":"200","found":6}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://kapital.uz/kommercheskaya-nedvizhimost-uzbekistana-2026/","status":"200","found":8}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://www.spot.uz/ru/2026/12/24/car-recycling/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-24T12:51:00.764Z","link":"https://kun.uz/news/2026/12/24/rossiya-ozbekiston-va-yana-8-ta-mamlakatdan-olma-importini-cheklashi-mumkin-66311","status":"200","found":1}
