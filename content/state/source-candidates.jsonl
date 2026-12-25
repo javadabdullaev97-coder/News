@@ -51207,3 +51207,13 @@
 {"ev":"fetched","at":"2026-12-25T08:20:57.513Z","link":"https://www.spot.uz/ru/2026/12/25/bill-gates/","status":"200","found":18}
 {"ev":"fetched","at":"2026-12-25T08:20:57.513Z","link":"https://podrobno.uz/cat/economic/novostroyki-tashkenta-za-god-podorozhali-do-13-/","status":"200","found":5}
 {"ev":"fetched","at":"2026-12-25T08:20:57.513Z","link":"https://podrobno.uz/cat/politic/v-uzbekistane-planiruyut-izmenit-poryadok-postupleniya-v-vuzy-i-rasshirit-podderzhku-uchebnykh-tsent/","status":"200","found":3}
+{"ev":"seen","domain":"senat.uz","at":"2026-12-25T08:51:03.673Z","url":"https://senat.uz/ru/post/post-6687","foundIn":"https://anhor.uz/ru/news/uzbekistan-statistika-top-50-stran","sourceId":"anhor-uz","context":"По итогам 2025 года Узбекистан набрал 85,97 балла из 100. В 2021 году этот показатель составлял 71,06 балла. Таким образом, за четыре года оценка эффективности национальной статистической системы выросла почти на 15 баллов."}
+{"ev":"seen","domain":"worldbank.org","at":"2026-12-25T08:51:03.673Z","url":"https://www.worldbank.org/en/programs/statistical-performance-indicators?utm_source=chatgpt.com","foundIn":"https://anhor.uz/ru/news/uzbekistan-statistika-top-50-stran","sourceId":"anhor-uz","context":"Согласно методологии Всемирного банка, индекс охватывает пять основных направлений:"}
+{"ev":"fetched","at":"2026-12-25T08:51:03.677Z","link":"https://podrobno.uz/cat/economic/mirziyeev-prizval-ekonomit-elektrichestvo-i-rasskazal-kak-uzbekistan-budet-reshat-problemy-v-energet/","status":"200","found":3}
+{"ev":"fetched","at":"2026-12-25T08:51:03.678Z","link":"https://podrobno.uz/cat/economic/uzbekistan-planiruet-uvelichit-vvp-do-230-milliardov-dollarov-v-2027-godu/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-25T08:51:03.678Z","link":"https://podrobno.uz/cat/obchestvo/v-uzbekistane-mogut-rasshirit-sotspodderzhku-detey-vyvezennykh-iz-zon-vooruzhennykh-konfliktov/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-25T08:51:03.678Z","link":"https://podrobno.uz/cat/politic/chast-tashkentskoy-oblasti-mogut-peredat-novoy-turanskoy-oblasti/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-25T08:51:03.678Z","link":"https://anhor.uz/ru/news/tekhnikusy-investoram-syrdareya","status":"200","found":26}
+{"ev":"fetched","at":"2026-12-25T08:51:03.678Z","link":"https://anhor.uz/ru/news/uzbekistan-statistika-top-50-stran","status":"200","found":22}
+{"ev":"fetched","at":"2026-12-25T08:51:03.678Z","link":"https://anhor.uz/ru/news/nacionalnaya-investkorporaciya-uzbekistan","status":"200","found":18}
+{"ev":"fetched","at":"2026-12-25T08:51:03.678Z","link":"https://nuz.uz/2026/12/25/zoloto-iz-bednoj-rudy-ngmk-vlozhit-pochti-730-mln-v-stroitelstvo-novogo-zavoda/","status":"200","found":55}
