@@ -51964,3 +51964,6 @@
 {"ev":"fetched","at":"2026-12-26T19:21:25.733Z","link":"https://daryo.uz/2026/12/26/isroil-hamasga-qurolsizlanish-uchun-15-aprelgacha-muhlat-berdi-oav","status":"200","found":14}
 {"ev":"fetched","at":"2026-12-26T19:21:25.733Z","link":"https://kun.uz/news/2026/12/26/qozogiston-mers-cov-virusi-xitoyga-tuyalar-orqali-otganini-rad-etdi-66672","status":"200","found":2}
 {"ev":"fetched","at":"2026-12-26T19:21:25.733Z","link":"https://sports.uz/ru/news/view/nazvani-luchshie-sudi-sezona-v-futzale","status":"429","found":0}
+{"ev":"seen","domain":"meteo.uz","at":"2026-12-26T19:50:54.195Z","url":"https://www.meteo.uz/#/ru/forecasts/next-day","foundIn":"https://nuz.uz/2026/12/27/sneg-morozy-i-tuman-kakoj-budet-pogoda-v-uzbekistane-v-voskresene/","sourceId":"nuz-uz","context":"В Ташкенте прогнозируется переменная облачность, возможен небольшой снег. Ночью температура составит −6…−8 градусов, днём — −1…+1 градус."}
+{"ev":"fetched","at":"2026-12-26T19:50:54.197Z","link":"https://daryo.uz/2026/12/27/eron-avstraliya-harbiy-dengiz-kuchlarini-terroristik-tashkilot-deb-elon-qildi","status":"200","found":13}
+{"ev":"fetched","at":"2026-12-26T19:50:54.197Z","link":"https://nuz.uz/2026/12/27/sneg-morozy-i-tuman-kakoj-budet-pogoda-v-uzbekistane-v-voskresene/","status":"200","found":55}
