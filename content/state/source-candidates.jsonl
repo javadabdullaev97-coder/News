@@ -52067,3 +52067,12 @@
 {"ev":"fetched","at":"2026-12-27T11:51:20.983Z","link":"https://www.gazeta.uz/ru/2026/12/27/crypto-uzb/","status":"200","found":5}
 {"ev":"fetched","at":"2026-12-27T11:51:20.983Z","link":"https://daryo.uz/2026/12/27/rossiya-82-mingdan-ortiq-migrantni-majburiy-chiqarib-yubordi","status":"200","found":3}
 {"ev":"fetched","at":"2026-12-27T11:51:20.983Z","link":"https://daryo.uz/2026/12/27/urganchda-tungi-klub-yertolasiga-yashiringan-4-nafar-osmir-qizning-ota-onasi-javobgarlikka-tortildi","status":"200","found":8}
+{"ev":"seen","domain":"israelhayom.com","at":"2026-12-27T12:21:31.303Z","url":"https://www.israelhayom.com/2026/12/27/night-of-riots-in-tel-aviv-leaves-nearly-100-arrested-123-injured/","foundIn":"https://anhor.uz/ru/v-mire/netanyahu-protesty-tel-aviv-besporyadki","sourceId":"anhor-uz","context":"Акция началась вечером 26 декабря в Тель-Авиве. На улицы города вышли тысячи человек. Часть демонстрантов прорвала полицейское оцепление и перекрыла одну из главных автомагистралей."}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://anhor.uz/ru/v-mire/netanyahu-protesty-tel-aviv-besporyadki","status":"200","found":12}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://anhor.uz/ru/news/molodezhnaya-uzbekistan-pobedila-yaponiyu","status":"200","found":12}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://anhor.uz/ru/news/bukhara-gazovaya-skvazhina-300-tysiach","status":"200","found":12}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://anhor.uz/ru/news/sindarov-trenersky-fund","status":"200","found":12}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://anhor.uz/ru/news/spros-valuta-uzbekistan-rost-20","status":"200","found":12}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://www.gazeta.uz/ru/2026/12/27/reestr/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://podrobno.uz/cat/sport/ushla-iz-zhizni-legenda-mirovogo-figurnogo-kataniya-tatyana-tarasova/","status":"timeout","found":0}
+{"ev":"fetched","at":"2026-12-27T12:21:31.305Z","link":"https://podrobno.uz/cat/sport/sindarov-podelitsya-znachitelnoy-chastyu-chempionskikh-prizovykh-so-svoimi-trenerami/","status":"timeout","found":0}
