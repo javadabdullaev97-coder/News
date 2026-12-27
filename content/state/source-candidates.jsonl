@@ -51967,3 +51967,4 @@
 {"ev":"seen","domain":"meteo.uz","at":"2026-12-26T19:50:54.195Z","url":"https://www.meteo.uz/#/ru/forecasts/next-day","foundIn":"https://nuz.uz/2026/12/27/sneg-morozy-i-tuman-kakoj-budet-pogoda-v-uzbekistane-v-voskresene/","sourceId":"nuz-uz","context":"В Ташкенте прогнозируется переменная облачность, возможен небольшой снег. Ночью температура составит −6…−8 градусов, днём — −1…+1 градус."}
 {"ev":"fetched","at":"2026-12-26T19:50:54.197Z","link":"https://daryo.uz/2026/12/27/eron-avstraliya-harbiy-dengiz-kuchlarini-terroristik-tashkilot-deb-elon-qildi","status":"200","found":13}
 {"ev":"fetched","at":"2026-12-26T19:50:54.197Z","link":"https://nuz.uz/2026/12/27/sneg-morozy-i-tuman-kakoj-budet-pogoda-v-uzbekistane-v-voskresene/","status":"200","found":55}
+{"ev":"fetched","at":"2026-12-27T02:51:39.270Z","link":"https://www.gazeta.uz/ru/2026/12/27/budget/","status":"200","found":3}
