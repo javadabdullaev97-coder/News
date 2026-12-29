@@ -52667,3 +52667,5 @@
 {"ev":"fetched","at":"2026-12-29T00:51:20.880Z","link":"https://daryo.uz/2026/12/28/migratsiya-agentligi-urushga-yollanish-tuzogiga-tushib-qolishdan-ogohlantirdi","status":"200","found":8}
 {"ev":"seen","domain":"meteo.uz","at":"2026-12-29T01:21:20.902Z","url":"https://www.meteo.uz/#/ru/forecasts","foundIn":"https://nuz.uz/2026/12/29/do-13-gradusov-i-bez-osadkov-kakoj-budet-pogoda-v-uzbekistane-29-dekabrya/","sourceId":"nuz-uz","context":"Об этом сообщает Узгидромет."}
 {"ev":"fetched","at":"2026-12-29T01:21:20.905Z","link":"https://nuz.uz/2026/12/29/do-13-gradusov-i-bez-osadkov-kakoj-budet-pogoda-v-uzbekistane-29-dekabrya/","status":"200","found":58}
+{"ev":"fetched","at":"2026-12-29T03:21:24.547Z","link":"https://www.gazeta.uz/ru/2026/12/29/crime-prediction/","status":"200","found":2}
+{"ev":"fetched","at":"2026-12-29T03:21:24.547Z","link":"https://www.gazeta.uz/ru/2026/12/29/technikums/","status":"200","found":2}
