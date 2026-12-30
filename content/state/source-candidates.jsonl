@@ -53321,3 +53321,13 @@
 {"ev":"fetched","at":"2026-12-30T13:21:34.030Z","link":"https://www.spot.uz/ru/2026/12/30/airbus-a350/","status":"200","found":5}
 {"ev":"fetched","at":"2026-12-30T13:21:34.030Z","link":"https://kun.uz/news/2026/12/30/tojikistonda-bolalarga-nisbatan-jinsiy-zoravonlik-uchun-kimyoviy-kastratsiya-joriy-etiladi-67125","status":"200","found":1}
 {"ev":"fetched","at":"2026-12-30T13:21:34.030Z","link":"https://kun.uz/news/2026/12/30/gurjistonda-300-ga-yaqin-ozbekistonlik-ayol-surrogat-ona-boldi-67122","status":"200","found":1}
+{"ev":"seen","domain":"aca.uz","at":"2026-12-30T13:51:29.718Z","url":"https://aca.uz/ru/article/toskent-sari-ududidagi-avtobus-bekatlarini-iangilas-bilan-bogliq-olatlar-rganildi","foundIn":"https://www.gazeta.uz/ru/2026/12/30/bus-stops-tashkent/","sourceId":"gazeta-uz","context":"В июле Агентство по противодействию коррупции сообщило о результатах изучения проекта модернизации столичных остановок."}
+{"ev":"seen","domain":"uza.uz","at":"2026-12-30T13:51:29.718Z","url":"https://uza.uz/posts/965736","foundIn":"https://kun.uz/news/2026/12/30/infarkt-va-insultga-qarshi-oltin-soat-algoritmi-ishga-tushdi-67127","sourceId":"kun-uz","context":"xabar"}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://anhor.uz/ru/obshestvo/12-rassledovaniy-anhor-uz-kotorye-vy-mogli-propustit","status":"200","found":25}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://kapital.uz/fizlitsa-smogut-vyvozit-kommercheskie-tovary/","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://www.gazeta.uz/ru/2026/12/30/bus-stops-tashkent/","status":"200","found":6}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://kun.uz/news/2026/12/30/infarkt-va-insultga-qarshi-oltin-soat-algoritmi-ishga-tushdi-67127","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://kun.uz/news/2026/12/30/aqsh-amaliyotidan-aqsh-amaliyotigacha-yilning-12-ta-asosiy-voqeasi-67121","status":"200","found":0}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://daryo.uz/2026/12/30/ozbekistonda-dollar-kursi-yana-kotarildi-12","status":"200","found":5}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://nuz.uz/2026/12/30/desyat-vuzov-uzbekistana-smogut-prinimat-vypusknikov-v-magistraturu-bez-konkursa/","status":"200","found":56}
+{"ev":"fetched","at":"2026-12-30T13:51:29.727Z","link":"https://nuz.uz/2026/12/30/dollar-priblizilsya-k-godovomu-maksimumu-kak-izmenilsya-kurs-valyuty-v-uzbekistane/","status":"200","found":54}
