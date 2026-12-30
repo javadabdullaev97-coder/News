@@ -53201,3 +53201,12 @@
 {"ev":"fetched","at":"2026-12-30T07:50:55.004Z","link":"https://www.gazeta.uz/ru/2026/12/30/care/","status":"200","found":6}
 {"ev":"fetched","at":"2026-12-30T07:50:55.004Z","link":"https://daryo.uz/2026/12/30/derazalarga-naqsh-chizishdan-fizika-qonunlarini-buzishgacha-nega-qorboboni-hamma-yaxshi-koradi","status":"200","found":12}
 {"ev":"fetched","at":"2026-12-30T07:50:55.005Z","link":"https://kapital.uz/bankov-brendov-zapustyat-tashkente-proekta/","status":"200","found":4}
+{"ev":"seen","domain":"weather.com","at":"2026-12-30T08:21:08.646Z","url":"https://weather.com/ru-KG/uz/city/tashkent/tenday","foundIn":"https://www.afisha.uz/ru/gorod/2026/12/30/weather","sourceId":"afisha-uz","context":"Прогноз погоды в Ташкенте на праздничные выходные с 31 декбаря 2026 по 3 января 2027 года."}
+{"ev":"fetched","at":"2026-12-30T08:21:08.655Z","link":"https://anhor.uz/ru/v-mire/moshchnyy-storm-ssha-kaliforniya-navodnenia","status":"200","found":16}
+{"ev":"fetched","at":"2026-12-30T08:21:08.655Z","link":"https://anhor.uz/ru/v-mire/strelba-sikhskom-khrame-kaliforniya","status":"200","found":19}
+{"ev":"fetched","at":"2026-12-30T08:21:08.656Z","link":"https://www.afisha.uz/ru/gorod/2026/12/30/weather","status":"200","found":2}
+{"ev":"fetched","at":"2026-12-30T08:21:08.656Z","link":"https://repost.uz/life/pochemu-net-kogda-da","status":"200","found":17}
+{"ev":"fetched","at":"2026-12-30T08:21:08.656Z","link":"https://anhor.uz/ru/news/chastnye-agentstva-zanyatosti-rejting","status":"200","found":15}
+{"ev":"fetched","at":"2026-12-30T08:21:08.656Z","link":"https://repost.uz/vladimir-tyurdenev","status":"200","found":26}
+{"ev":"fetched","at":"2026-12-30T08:21:08.656Z","link":"https://repost.uz/akkuratnee-tam-na-ng","status":"200","found":27}
+{"ev":"fetched","at":"2026-12-30T08:21:08.656Z","link":"https://www.spot.uz/ru/2026/12/30/tax-benefits/","status":"200","found":5}
