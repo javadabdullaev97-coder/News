@@ -53566,3 +53566,15 @@
 {"ev":"fetched","at":"2026-12-30T23:51:02.400Z","link":"https://sports.uz/ru/news/view/v-uzbekistane-sostoyalas-vstrecha-molodix-i-pochyotnix-futbolnix-arbitrov","status":"429","found":0}
 {"ev":"fetched","at":"2026-12-30T23:51:02.400Z","link":"https://podrobno.uz/cat/politic/v-uzbekistane-khokimiyatam-dali-dve-nedeli-chtoby-snyat-grif-sekretnosti-s-neobosnovanno-zakrytykh-d/","status":"200","found":5}
 {"ev":"fetched","at":"2026-12-30T23:51:02.400Z","link":"https://www.gazeta.uz/ru/2026/12/30/city/","status":"200","found":7}
+{"ev":"seen","domain":"doi.org","at":"2026-12-31T00:20:54.468Z","url":"https://doi.org/10.1029/2025GL120826","foundIn":"https://kun.uz/news/2026/12/30/er-yuzidagi-chollar-maydoni-40-yilda-qariyb-900-ming-kvadrat-kilometrga-qisqargan-67071","sourceId":"kun-uz","context":"beradi"}
+{"ev":"seen","domain":"senat.uz","at":"2026-12-31T00:20:54.468Z","url":"https://senat.uz/oz/post/post-6699","foundIn":"https://kun.uz/news/2026/12/30/hokimliklarga-asossiz-yashirilgan-hujjatlarni-elon-qilish-uchun-ikki-hafta-muhlat-berildi-67069","sourceId":"kun-uz","context":"ötdi"}
+{"ev":"seen","domain":"meedprojects.com","at":"2026-12-31T00:20:54.468Z","url":"https://www.meedprojects.com/project-profile/?pid=337668","foundIn":"https://kun.uz/news/2026/12/30/saudiya-arabistonida-ulkan-kozgu-shahar-qurilishi-kamida-2030-yilgacha-toxtatildi-67066","sourceId":"kun-uz","context":"qaratadi"}
+{"ev":"seen","domain":"sofascore.com","at":"2026-12-31T00:20:54.468Z","url":"https://www.sofascore.com/","foundIn":"https://daryo.uz/2026/12/30/abduqodir-husanovning-evertonga-qarshi-oyini-qanday-baholandi","sourceId":"daryo-uz","context":"Uchrashuvda 30 daqiqa harakat qilgan Abduqodir Husanovning harakatlari Sofascore tomonidan 6,6 ballga baholandi. “Siti” tarkibida eng yuqori ballni darvozabon Rulyi olgan — 7,6 ball."}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://kun.uz/news/2026/12/30/er-yuzidagi-chollar-maydoni-40-yilda-qariyb-900-ming-kvadrat-kilometrga-qisqargan-67071","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://kun.uz/news/2026/12/30/hokimliklarga-asossiz-yashirilgan-hujjatlarni-elon-qilish-uchun-ikki-hafta-muhlat-berildi-67069","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://repost.uz/life/put-k-sinu-cherez-sud","status":"200","found":19}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://repost.uz/nepogoda-tam-razoshlas","status":"200","found":27}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://repost.uz/raboti-bolshe-i-deneg-toje-poluchaetsya","status":"200","found":29}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://www.spot.uz/ru/2026/12/30/tashkent-infrastructure/","status":"200","found":4}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://kun.uz/news/2026/12/30/saudiya-arabistonida-ulkan-kozgu-shahar-qurilishi-kamida-2030-yilgacha-toxtatildi-67066","status":"200","found":1}
+{"ev":"fetched","at":"2026-12-31T00:20:54.474Z","link":"https://daryo.uz/2026/12/30/abduqodir-husanovning-evertonga-qarshi-oyini-qanday-baholandi","status":"200","found":12}
