@@ -54046,3 +54046,6 @@
 {"ev":"fetched","at":"2027-01-01T17:51:19.596Z","link":"https://sports.uz/ru/news/view/abdurauf-buriev-igrok-navbaxora","status":"200","found":4}
 {"ev":"fetched","at":"2027-01-01T17:51:19.596Z","link":"https://daryo.uz/2027/01/01/fide-reytingi-yangilandi-abdusattorov-kuchli-beshlikka-qaytdi-sindorov-oz-ornini-saqlab-qoldi","status":"200","found":10}
 {"ev":"fetched","at":"2027-01-01T17:51:19.596Z","link":"https://daryo.uz/2027/01/01/britaniyada-2008-yildan-keyin-tugilganlarga-sigaret-sotish-umrbod-taqiqlandi","status":"200","found":14}
+{"ev":"seen","domain":"ubs.com","at":"2027-01-01T18:21:27.150Z","url":"https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf#page=26","foundIn":"https://kun.uz/news/2027/01/01/milliarderlar-yaqin-15-yildagi-asosiy-boylik-manbalarini-malum-qilishdi-67350","sourceId":"kun-uz","context":"(.pdf)"}
+{"ev":"fetched","at":"2027-01-01T18:21:27.153Z","link":"https://kun.uz/news/2027/01/01/milliarderlar-yaqin-15-yildagi-asosiy-boylik-manbalarini-malum-qilishdi-67350","status":"200","found":1}
+{"ev":"fetched","at":"2027-01-01T18:21:27.153Z","link":"https://daryo.uz/2027/01/01/dunyo-mamlakatlari-2027-yilni-qanday-kutib-oldi","status":"200","found":39}
